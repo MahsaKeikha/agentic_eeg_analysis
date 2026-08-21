@@ -1,0 +1,1 @@
+{"type":"object","properties":{"channels":{"type":"array"},"sampling_rate":{"type":"number"},"metadata":{"type":"object"}}}
